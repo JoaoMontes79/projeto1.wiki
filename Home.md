@@ -1,11 +1,15 @@
 # A sintaxe básica de MarkDown
 ## Parágrafos
 
+[Ir para a página extra](extra)
+
+[Listas Ordenadas](#listas-ordenadas) | [imagens](#imagens) | [codigo](#bloco-de-codigo)
+
 Acima esta o cabeçalho
 
 para criar um parágrafo é uma linha em branco
 
-#Listas
+# Listas
 
 Existem listas ordenadas e não ordenadas
 
